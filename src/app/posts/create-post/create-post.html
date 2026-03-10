@@ -1,0 +1,13 @@
+<p>create-post works!</p>
+<input type="text"  [(ngModel)]="title"><br>
+<textarea rows="2" [(ngModel)]="content">
+</textarea>
+<hr>
+<button (click)="onSavePost()">Save Post</button>
+@for (item of newPost; track item; let i = $index) 
+{
+<div>
+<p>{{item.title}}</p>
+<p>{{item.content}}</p>
+</div>
+}
